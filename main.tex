@@ -1,0 +1,362 @@
+\documentclass{laporankp}
+
+\usepackage{longtable}
+
+\title{Ini Judul}
+\author{Penulis}
+\nim{A11.20XX.XXXXX}
+\penyelia{Penyelia}
+\pembimbing{Pembimbing}
+\addbibresource{references.bib}
+
+\begin{document}
+\maketitlepage
+
+\frontmatter
+\lembarpersetujuan{12 Juni 2026}
+
+\begin{abstrak}
+  Berisikan uraian umum projek di mitra, masalah, tujuan, solusi, metode
+  yang digunakan dan hasil projek. Abstrak ditulis dengan format ukuran
+  font 12, justify, spasi tunggal dan jumlah kata antara 150 -- 200 kata. Kata
+  kunci pada abstrak terdiri dari 3 -- 5 kata. Contoh: Akibat lahan yang
+  semakin terbatas dan mahal serta keinginan masyarakat mendapatkan
+  tempat tinggal dekat kantornya menyebabkan proyek pembangunan
+  gedung apartemen meningkat. Bangunan tinggi untuk apartemen cukup
+  unik karena tidak digunakan kolom tetapi dinding tipis, oleh karena itu
+  dalam pelaksanaannya perlu suatu bekisting khusus yang belum biasa
+  dipakai di kota Jakarta. Laporan kerja praktek ini akan melaporkan garis
+  besar pelaksanaan di proyek apartemen tersebut dan secara khusus akan
+  membahas cara kerja bekisting khusus tersebut termasuk problem yang
+  dihadapi di lapangan.
+
+  \katakunci{bekisting, apartemen}
+\end{abstrak}
+
+\begin{katapengantar}
+  Puji syukur kepada Tuhan yang Maha Esa atas segala berkat yang telah
+  diberikan-Nya, sehingga Laporan Kerja Praktek ini dapat diselesaikan.
+
+  Laporan Kerja Praktek dengan judul \textit{\title} ini ditunjukkan untuk
+  memenuhi sebagian persyaratan akademik guna menyelesaikan studi di
+  Program Studi Sarjana Teknik Informatika Universitas Dian Nuswantoro Semarang.
+
+  Penulis menyadari bahwa tanpa bimbingan, bantuan, dan doa dari
+  berbagai pihak, Laporan Kerja Praktek ini tidak akan dapat
+  diselesaikan tepat pada waktunya. Oleh karena itu, penulis
+  mengucapkan terima kasih yang sebesar-besarnya kepada semua pihak
+  yang telah membantu dalam proses penulisan Laporan Kerja Praktek ini,
+  yaitu kepada:
+
+  \begin{enumerate}
+    \item Prof. Dr. Pulung Nurtantio Andono, S.T., M.Kom., selaku Rektor
+      Universitas Dian Nuswantoro.
+    \item Sri Winarno, Ph.D, selaku Dekan Fakultas Ilmu Komputer.
+    \item Dr. Edy Mulyanto, S.Si., M.Kom., selaku Ketua Program Studi
+      Sarjana Teknik Informatika.
+    \item Yani Parti Astuti, S.Si, M.Kom selaku Koordinator KP Program
+      Studi Sarjana Teknik Informatika.
+    \item Pembimbing \pembimbing, selaku Dosen Pembimbing Kerja
+      Praktek yang telah memberikan bimbingan dan banyak memberikan
+      masukan kepada penulis.
+    \item Pimpinan perusahaan, selaku Pimpinan  yang berkenan memberi
+      ijin penulis untuk melaksanakan kerja praktek di
+      tempat yang Bapak pimpin.
+    \item Ibu, Bapak, kakak serta adik yang telah memberikan dukungan
+      moril. Doa, dan kasih sayang.
+    \item Semua pihak yang namanya tidak dapat disebutkan satu per satu.
+  \end{enumerate}
+
+  Akhir kata, penulis menyadari bahwa mungkin masih terdapat kekurangan
+  dalam Laporan Kerja Praktek ini. Oleh karena itu, kritik dan saran
+  dari pembaca sangat bermanfaat bagi penulis. Semoga Laporan Kerja
+  Praktek ini dapat bermanfaat bagi semua pihak yang membacanya.
+\end{katapengantar}
+
+\tableofcontents
+\listoffigures
+\listoftables
+\listofattachments
+
+\mainmatter
+\chapter{Pendahuluan}
+\section{Latar Belakang}
+
+Latar belakang berisi uraian umum tentang projek mitra yang
+dilakukan, mengapa masalah penting diteliti, solusi yang diusulkan,
+dan metode yang digunakan untuk menyelesaikan masalah tersebut dan
+sesuai dengan solusi yang diusulkan.
+
+Isi latar belakang berisi uraian dari permasalahan pada mitra.
+Masalah mitra perlu diidentifikasi secara logis dan valid. Supaya
+logis dan valid perlu dilakukan objektifikasi masalah dengan cara
+analisis melalui studi lapangan melalui data asli, angket, dan
+kuesioner. Serta melakukan studi literatur melalui artikel di jurnal,
+prosiding, laporan tugas akhir, laporan kerja praktek, dan penelitian
+sebelumnya. Penggunaan kalimat atau pernyataan dari penelitian lain
+wajib di sitasi dalam penulisan pernyataan yang dibuat. Pada kerja
+praktek ini format sitasi menggunakan format APA yaitu terdiri nama
+penulis dan tahun. Berikut merupakan contoh sitasi dari artikel
+jurnal, prosiding atau buku. Contoh sitasi dari artikel jurnal
+\parencite{kalaivani2020}, contoh sitasi dengan buku
+\parencite{mutingi2016}. Penggunaan artikel sebaiknya dalam rentang
+waktu 5 tahun
+terakhir untuk artikel jurnal dan prosiding dan 10 tahun terakhir untuk buku.
+
+Konten atau isi dalam sub bab ditulis dalam format font Times New
+Roman, 12 pt, spasi 1.5, dan \textit{justify} (rata kanan kiri). Awal kalimat
+pada masing – masing paragraf menjorok 1 cm. \textbf{Halaman minimal dari Bab
+1 sampai Daftar Pustaka adalah 40 halaman.}
+
+\section{Rumusan Masalah}
+
+Rumusan masalah mengacu pada masalah yang diuraikan dalam latar
+belakang dirumuskan secara singkat dalam bentuk \textbf{pernyataan}
+atau \textbf{pertanyaan}.
+
+Jika rumusan masalah lebih dari 1 (satu), maka rumusan masalah
+ditulis dalam format numbering berikut:
+
+\begin{enumerate}
+  \item Rumusan masalah pertama
+  \item Rumusan masalah kedua
+  \item Rumusan masalah ketiga
+\end{enumerate}
+
+Rumusan masalah ditulis dalam format font Times New Roman, 12 pt,
+spasi 1.5, dan justify (rata kanan kiri). Format penomoran
+menggunakan format angka 1,2,3.
+
+\section{Batasan Masalah}
+
+Batasan masalah berisi ruang lingkup tugas akhir yang diambil
+sehingga penulis tidak terlalu luas atau sempit dalam pembahasan
+materi tugas akhir.
+
+Jika batasan masalah lebih dari 1 (satu), maka perlu ditulis dalam
+format numbering sebagai berikut:
+
+\begin{enumerate}
+  \item Batasan masalah pertama
+  \item Batasan masalah kedua
+  \item Batasan masalah ketiga
+\end{enumerate}
+
+Batasan masalah ditulis dalam format font Times New Roman, 12 pt,
+spasi 1.5, dan justify (rata kanan kiri). Format penomoran
+menggunakan format angka 1,2,3.
+
+\section{Tujuan}
+
+Tujuan penelitian berisi pernyataan yang digunakan untuk menjawab
+masalah – masalah pada rumusan masalah. Tujuan penelitian berisi
+penjelasan spesifik tentang hal – hal yang ingin dicapai pada
+penelitian yang dilakukan. Tujuan penelitian menjawab rumusan
+masalah. Jika rumusan masalah ada 3 maka tujuannya juga ada 3.
+
+Jika tujuan penelitian lebih dari 1 (satu), maka perlu ditulis dalam
+format numbering sebagai berikut:
+
+\begin{enumerate}
+  \item Tujuan penelitian pertama
+  \item Tujuan penelitian kedua
+  \item Tujuan penelitian ketiga
+\end{enumerate}
+
+Tujuan penelitian ditulis dalam format font Times New Roman, 12 pt,
+spasi 1.5, dan justify (rata kanan kiri). Format penomoran
+menggunakan format angka 1,2,3.
+
+\section{Manfaat}
+
+Uraian singkat menjelaskan manfaat dari gagasan kreatif hasil Tugas
+Akhir untuk dikontribusikan kepada bidang ilmu pengetahuan dan
+teknologi, atau kepada pengembangan kelembagaan atau Pembangunan,
+atau menimbulkan suatu inspirasi yang dapat dikembangkan oleh
+mahasiswa lainnya. Secara umum manfaat dapat menggambarkan kontribusi
+yang diberikan penelitian tugas akhir
+
+Manfaat penelitian ditulis dalam format font Times New Roman, 12 pt,
+spasi 1.5, dan justify (rata kanan kiri). Format penomoran
+menggunakan format angka 1,2,3.
+
+\chapter{Landasan Teori}
+
+Landasan berisi teori:teori, landasan, paradigma, cara pandang;
+metode – metode yang telah ada dan atau akan digunakan, atau konsep
+yang telah diuji kebenarannya. Buat Sub Bab yang diperlukan.
+
+\section{Landasan Teori 1}
+
+Berisi penjelasan tentang penelitian sebelumnya yang berkaitan dengan
+penelitian yang akan dibuat. Dapat berisi tabel \textit{state-of-the-art} yang
+terdiri dari kolom judul artikel, masalah, metode, dan.
+
+{
+  \hbadness=10000
+  \begin{longtable}{|c|p{2.9cm}|p{2.9cm}|p{2.9cm}|p{2.9cm}|}
+    \caption{Contoh Tabel} \label{tab:contoh} \\
+
+    \hline
+    \multicolumn{1}{|c|}{\textbf{No}} &
+    \multicolumn{1}{c|}{\textbf{Judul}} &
+    \multicolumn{1}{c|}{\textbf{Masalah}} &
+    \multicolumn{1}{c|}{\textbf{Metode}} &
+    \multicolumn{1}{c|}{\textbf{Hasil}} \\
+    \hline
+    \endfirsthead
+
+    \hline
+    \multicolumn{1}{|c|}{\textbf{No}} &
+    \multicolumn{1}{c|}{\textbf{Judul}} &
+    \multicolumn{1}{c|}{\textbf{Masalah}} &
+    \multicolumn{1}{c|}{\textbf{Metode}} &
+    \multicolumn{1}{c|}{\textbf{Hasil}} \\
+    \hline
+    \endhead
+
+    1 & Judul artikel (nama penulis, tahun) & Berisi uraian singkat
+    masalah & Berisi uraian singkat metode atau algoritma yang
+    diusulkan & Uraian singkat hasil penelitian \\
+    \hline
+
+  \end{longtable}
+}
+
+Tabel
+\ref{tab:contoh}
+contoh Tabel yang berarti gambar tersebut merupakan Tabel pertama dalam bab 2.
+
+\section{Landasan Teori 2}
+
+\subsection{Tabel dan Gambar}
+
+Format penulisan tabel menggunakan judul tabel atau caption atas
+dengan format angka 1, 2, 3 bab dan urutan. Penomoran pada caption
+Tabel adalah berkelanjutan yaitu melanjutkan nomor tabel dari tabel
+sebelumnya pada setiap Bab. Format penulisan adalah Ukuran 12 pt dan
+rata tengah (center).  Header pada tabel atau judul kolom tabel
+dicetak tebal (bold).
+
+\begin{figure}
+  \centering
+  \includegraphics[width=4cm]{images/logo.png}
+  \caption{Logo UDINUS}
+  \label{fig:logo_udinus}
+\end{figure}
+
+Format penulisan gambar menggunakan keterangan gambar atau caption
+bawah dengan format angka 1, 2, 3 bab dan urutan. Penomoran pada
+caption Gambar adalah berkelanjutan yaitu melanjutkan nomor gambar
+dari gambar sebelumnya pada setiap Bab. Format penulisan adalah
+ukuran 12 pt dan rata Tengah.
+
+Setiap \textit{caption} tabel dan gambar wajib disebutkan dalam penjelasan
+paragraf. Sebagai contoh Gambar
+\ref{fig:logo_udinus}
+dan Tabel
+\ref{tab:contoh}.
+
+\chapter{Tempat Kerja Praktek}
+
+Bab 3 berisi sejarah singkat tempat kerja praktek, struktur
+organisasi, dan menceritakan tentang peraturan perusahaan untuk
+karyawan (misal jam masuk kantor, istirahat dan pulang disertai
+dengan sangsi bagi karyawan).
+
+\section{Sejarah}
+
+Sejarah Tempat Kerja Praktek.
+
+\section{Struktur Organisasi}
+
+Struktur Organisasi Tempat Kerja Praktek.
+
+\section{Job Deskripsi}
+
+Deskripti saat Tempat Kerja Praktek.
+
+\chapter{Hasil dan Pembahasan}
+
+Bab Hasil dan Pembahasan berisi Implementasi Produk / tampilan
+program. Buat Sub Bab yang diperlukan. Berikut contoh tabel dan gambar.
+
+{
+  \hbadness=10000
+  \begin{longtable}{|c|p{2.9cm}|p{2.9cm}|p{2.9cm}|p{2.9cm}|}
+    \caption{Contoh Tabel 2} \label{tab:contoh_2} \\
+
+    \hline
+    \multicolumn{1}{|c|}{\textbf{No}} &
+    \multicolumn{1}{c|}{\textbf{Judul}} &
+    \multicolumn{1}{c|}{\textbf{Masalah}} &
+    \multicolumn{1}{c|}{\textbf{Metode}} &
+    \multicolumn{1}{c|}{\textbf{Hasil}} \\
+    \hline
+    \endfirsthead
+
+    \hline
+    \multicolumn{1}{|c|}{\textbf{No}} &
+    \multicolumn{1}{c|}{\textbf{Judul}} &
+    \multicolumn{1}{c|}{\textbf{Masalah}} &
+    \multicolumn{1}{c|}{\textbf{Metode}} &
+    \multicolumn{1}{c|}{\textbf{Hasil}} \\
+    \hline
+    \endhead
+
+    1 & Judul artikel (nama penulis, tahun) & Berisi uraian singkat
+    masalah & Berisi uraian singkat metode atau algoritma yang
+    diusulkan & Uraian singkat hasil penelitian \\
+    \hline
+
+  \end{longtable}
+}
+
+Tabel \ref{tab:contoh_2}
+contoh Tabel yang berarti gambar tersebut merupakan Tabel
+pertama dalam bab 4.
+
+\begin{figure}
+  \centering
+  \includegraphics[width=4cm]{images/logo.png}
+  \caption{Logo UDINUS 2}
+  \label{fig:logo_udinus_2}
+\end{figure}
+
+Setiap caption tabel dan gambar wajib disebutkan dalam penjelasan
+paragraf. Sebagai contoh Gambar \ref{tab:contoh_2}
+dan \ref{fig:logo_udinus_2}.
+
+\chapter{Penutup}
+
+\section{Kesimpulan}
+
+Berisi rangkuman keseluruhan isi yang sudah dibahas. Uraian secara
+umum terhadap masalah dan tujuan penelitian yang dilakukan.
+Pembahasan apakah hasil penelitian menjawab rumusan masalah
+
+\section{Saran}
+
+Sub bab ini berisi saran perluasan, pengembangan, pendalaman, pengkajian ulang
+
+\printbibliography
+
+\begin{attachments}
+
+  \attachment{Foto Kegiatan Kerja Praktek}
+  [Minimal 4 foto Kegiatan pada saat melaksanakan kerja praktek]
+
+  \attachment{Data Pelaksana Kerja Praktek}
+  [Ada di file Log KP TI A4: Scan Halaman awal, DATA PELAKSANA KERJA
+    PRAKTEK, setelah lengkap semua tanda tangan, jangan lupa cap di
+  tanda tangan mitra]
+
+  \attachment{Log Harian}
+  [Ada di file Log KP TI A4:
+  Scan halaman 1-2, Log Harian, setelah lengkap paraf dari mitra]
+
+  \attachment{Penilaian Penyelia}
+  [Ada di file Log KP TI A4: Scan Halaman 5, Penilaian Penyelia]
+
+\end{attachments}
+\end{document}
